@@ -13,6 +13,14 @@ P9는 자체 연속 표면 마네킹과 **cm 눈금 드래그·0.5cm 숫자 입�
 - 팀: **교수님의 최애들** — 정의찬(팀장), 이지민, 손유리, 황상윤
 - 지도교수: 안홍섭
 
+## 시연 영상
+
+[![2026 캡스톤디자인 최종 발표](https://img.youtube.com/vi/6TrEPlsQ6sA/maxresdefault.jpg)](https://youtu.be/6TrEPlsQ6sA)
+[![3D 아바타 · AI 가상 피팅 실기기 시연](https://img.youtube.com/vi/IPk-p2OFO0E/maxresdefault.jpg)](https://youtu.be/IPk-p2OFO0E)
+
+- [FashionFit | AI 기반 맞춤형 패션 서비스 개발 · 2026 캡스톤디자인 최종 발표](https://youtu.be/6TrEPlsQ6sA)
+- [Fashion AI (FashionFit) | 3D 아바타 · AI 가상 피팅 실기기 시연](https://youtu.be/IPk-p2OFO0E)
+
 ## 주요 기능
 
 | 분야 | 기능 |
